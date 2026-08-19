@@ -3,11 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <title>Redirecionando…</title>
-    <meta http-equiv="refresh" content="0;url=/super-mega/" />
     <script>
       (function () {
-        var dest = '/super-mega/' + window.location.search + window.location.hash
-        window.location.replace(dest)
+        var dest = '/super-mega/' + location.search + location.hash
+        location.replace(dest)
       })()
     </script>
   </head>
